@@ -1,0 +1,9 @@
+/* greeting.css */
+.welcome {
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
